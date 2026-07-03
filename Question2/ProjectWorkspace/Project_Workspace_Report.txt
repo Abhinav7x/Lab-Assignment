@@ -1,0 +1,32 @@
+
+1. Directory Structure Created
+A project workspace named "ProjectWorkspace" was created with the following directories:
+- docs
+- src
+- backup
+
+Files created:
+- docs/readme.txt
+- src/main.c
+
+2. File Permissions Before Modification
+Default permissions were displayed using the `ls -l` command before making any changes.
+
+3. File Permissions After Modification
+The following permission changes were applied:
+- docs: 700
+- src: 750
+- backup: 700
+- docs/readme.txt: 600
+
+The updated permissions were verified using the `ls -l` and `ls -ld` commands.
+
+4. Ownership Details
+The ownership of all files and directories was verified using the `ls -l` command. The owner and group are both "abhi94v".
+
+5. Umask Value
+The current umask value is:
+002
+
+6. Explanation
+A secure workspace was created by organizing project files into separate directories and restricting access using Linux file permissions. Sensitive files are only accessible to the owner, while appropriate permissions are provided for shared project resources.

@@ -1,0 +1,24 @@
+Link Analysis Report
+====================
+
+Name: Abhinav Sahani
+Question: 3 - File System and Link Analysis
+
+1. Inode Numbers
+The inode numbers were displayed using the `ls -li` command.
+The original file and hard link shared the same inode number, while the symbolic link had a different inode number.
+
+2. Comparison Between Hard Link and Symbolic Link
+- Hard Link:
+  Shares the same inode as the original file and continues to work even if the original file is deleted.
+- Symbolic Link:
+  Has a different inode and points to the pathname of the original file. It becomes invalid if the original file is deleted.
+
+3. Effect of Deleting the Original File
+After deleting the original file, the hard link remained accessible because it references the same inode. The symbolic link became broken because its target file no longer existed.
+
+4. Metadata Collected
+Metadata such as inode number, file size, permissions, ownership, timestamps, and link count were collected using the `stat` command.
+
+5. Conclusion
+Hard links provide another reference to the same file and remain valid after the original filename is removed. Symbolic links are more flexible because they can point to files across directories or file systems, but they become unusable if the target file is deleted.

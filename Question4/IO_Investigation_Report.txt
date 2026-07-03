@@ -1,0 +1,20 @@
+I/O Investigation Report
+========================
+
+Name: Abhinav Sahani
+Question: 4 - File Access and I/O Investigation
+
+1. Open Files Identified
+The `lsof` command was used to check which processes had the file open. During the investigation, no process was using the file.
+
+2. File Descriptor Observations
+The `ls -l /proc/$$/fd` command displayed the shell's file descriptors. File descriptors 0, 1, and 2 represent standard input, standard output, and standard error.
+
+3. Output and Error Redirection
+Standard output was redirected to `output.txt` using `>`, and standard error was redirected to `error.txt` using `2>`.
+
+4. Resource Limits
+The `ulimit -a` command displayed the current shell resource limits, including the maximum number of open files.
+
+5. Explanation of Linux File I/O
+Linux uses file descriptors to manage input and output. Standard input, output, and error are represented by descriptors 0, 1, and 2, and redirection allows their output to be sent to files instead of the terminal.

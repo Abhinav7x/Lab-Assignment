@@ -1,0 +1,16 @@
+Linux Environment Verification Report
+
+Username and Groups:
+- Verified using the id command.
+
+Current Shell:
+- /usr/bin/zsh
+
+Current Working Directory:
+- /home/abhi94v
+
+Workspace Files:
+- Listed using ls -la.
+
+Network Verification:
+- Verified using ping -c 4 google.com.

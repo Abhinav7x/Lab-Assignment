@@ -1,0 +1,18 @@
+
+1. Available Storage Devices
+The available storage devices and their partitions were identified using the `lsblk` command.
+
+2. Mounted File Systems
+Mounted file systems and their mount points were displayed using the `mount` command.
+
+3. Disk Usage Statistics
+Disk usage information was collected using the `df -h` command, showing total, used, and available storage.
+
+4. Inode Utilization
+Inode usage was checked using the `df -i` command to ensure sufficient inodes were available.
+
+5. Storage Health Observations
+The storage devices were functioning normally, mounted correctly, and had adequate free space and inode availability.
+
+6. Recommendations
+Regularly monitor disk space and inode usage, remove unnecessary files, and perform periodic backups to maintain good storage health.
